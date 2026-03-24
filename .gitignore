@@ -1,0 +1,46 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+
+# Nested repo metadata backup
+backend/sky-take-out/.git.backup/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Root env local overrides
+.env.local
+.env.*.local
+
+# Frontend (Vue)
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.cache/
+
+# Frontend test outputs
+frontend/tests/unit/coverage/
+frontend/cypress/videos/
+frontend/cypress/screenshots/
+
+# Backend (Maven)
+backend/sky-take-out/**/target/
+
+# Mini program dependencies
+mp-weixin/node_modules/
+mp-weixin/node-modules/
+
+# Nginx build artifacts
+frontend-nginx/nginx-1.20.2/objs/
